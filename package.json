@@ -38,7 +38,7 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "5.20261013.1",
-    "@tailwindcss/postcss": "^4.1.8",
+    "@tailwindcss/postcss": "^4.1.18",
     "@types/node": "^22.15.29",
     "@types/pg": "8.20.0",
     "@types/react": "^19.1.6",
@@ -50,7 +50,7 @@
     "postcss": "^8",
     "prisma": "6.19.2",
     "sharp": "0.35.5",
-    "tailwindcss": "^4.1.8",
+    "tailwindcss": "^4.1.18",
     "typescript": "^5.8.3",
     "wrangler": "4.150.0"
   },
